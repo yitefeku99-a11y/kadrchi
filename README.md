@@ -2,13 +2,13 @@
 
 Kadrchi — kompyuter va telefonda AI yordamida quiz, stickman va animatsiya videolarini tayyorlash dasturi.
 
-## Yuklab olish (3.3.3)
+## Yuklab olish (3.3.4)
 
 | Qurilma | Fayl |
 |---|---|
-| Windows | [Kadrchi-Windows-3.3.3-Setup.exe](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Windows-3.3.3-Setup.exe) |
-| Android | [Kadrchi-Android-3.3.3.apk](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Android-3.3.3.apk) |
-| Brauzer kengaytmasi | [Kadrchi-Rasm-kengaytma-1.2.0.zip](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Rasm-kengaytma-1.2.0.zip) |
+| Windows | [Kadrchi-Windows-3.3.4-Setup.exe](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Windows-3.3.4-Setup.exe) |
+| Android | [Kadrchi-Android-3.3.4.apk](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Android-3.3.4.apk) |
+| Brauzer kengaytmasi | [Kadrchi-Rasm-kengaytma-1.2.1.zip](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Rasm-kengaytma-1.2.1.zip) |
 
 
 ## O'rnatish
@@ -31,7 +31,8 @@ Dastur va kengaytma birinchi ochilganda qurilma kodini ko'rsatadi. Kalitni Teleg
 - to'lovdan keyin kalit doimiy bo'ladi;
 - 1 qurilma = 1 kalit. Dastur yangilansa yoki boshqa joyga ko'chirilsa, kalit qayta so'raladi.
 
-## 3.3.3 dagi o'zgarishlar
+## 3.3.4 dagi o'zgarishlar
 
+- @kadirchi_bot yangi kalitlari qabul qilinadi (eski kalitlar ham ishlaydi).
 - AI Animatsiyada ko'rish va eksport "plan is not defined" xatosisiz ishlaydi.
 - Ovoz yaratilayotganda boshqa bosqichga o'tilsa, sahifa orqaga qaytib qolmaydi.
