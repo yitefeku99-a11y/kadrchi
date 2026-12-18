@@ -6,11 +6,10 @@ Kadrchi — kompyuter va telefonda AI yordamida quiz, stickman va animatsiya vid
 
 | Qurilma | Fayl |
 |---|---|
-| Windows | [Kadrchi-Windows-3.3.3-Setup.exe](https://github.com/yitefeku99-a11y/kadrchi/releases/latest/download/Kadrchi-Windows-3.3.3-Setup.exe) |
-| Android | [Kadrchi-Android-3.3.3.apk](https://github.com/yitefeku99-a11y/kadrchi/releases/latest/download/Kadrchi-Android-3.3.3.apk) |
-| Brauzer kengaytmasi | [Kadrchi-Rasm-kengaytma-1.2.0.zip](https://github.com/yitefeku99-a11y/kadrchi/releases/latest/download/Kadrchi-Rasm-kengaytma-1.2.0.zip) |
+| Windows | [Kadrchi-Windows-3.3.3-Setup.exe](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Windows-3.3.3-Setup.exe) |
+| Android | [Kadrchi-Android-3.3.3.apk](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Android-3.3.3.apk) |
+| Brauzer kengaytmasi | [Kadrchi-Rasm-kengaytma-1.2.0.zip](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Rasm-kengaytma-1.2.0.zip) |
 
-Barcha versiyalar: [Releases](https://github.com/yitefeku99-a11y/kadrchi/releases)
 
 ## O'rnatish
 
