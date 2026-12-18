@@ -8,7 +8,7 @@ Kadrchi — kompyuter va telefonda AI yordamida quiz, stickman va animatsiya vid
 |---|---|
 | Windows | [Kadrchi-Windows-3.3.4-Setup.exe](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Windows-3.3.4-Setup.exe) |
 | Android | [Kadrchi-Android-3.3.4.apk](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Android-3.3.4.apk) |
-| Brauzer kengaytmasi | [Kadrchi-Rasm-kengaytma-1.2.1.zip](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Rasm-kengaytma-1.2.1.zip) |
+| Brauzer kengaytmasi | [Kadrchi-Rasm-kengaytma-1.2.2.zip](https://github.com/yitefeku99-a11y/kadrchi/raw/main/yuklab-olish/Kadrchi-Rasm-kengaytma-1.2.2.zip) |
 
 
 ## O'rnatish
@@ -36,3 +36,8 @@ Dastur va kengaytma birinchi ochilganda qurilma kodini ko'rsatadi. Kalitni Teleg
 - @kadirchi_bot yangi kalitlari qabul qilinadi (eski kalitlar ham ishlaydi).
 - AI Animatsiyada ko'rish va eksport "plan is not defined" xatosisiz ishlaydi.
 - Ovoz yaratilayotganda boshqa bosqichga o'tilsa, sahifa orqaga qaytib qolmaydi.
+
+## Kengaytma 1.2.2
+
+- Promptlar endi saytga haqiqatan yuboriladi (oldin faqat maydonga yozilib qolardi).
+- Ishlayotganda brauzer tepasida "debugging" yozuvi chiqadi — bu normal, "Отмена"ni bosmang.
